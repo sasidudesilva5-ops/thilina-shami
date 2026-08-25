@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2b0716" />
+  <title>Thilina &amp; Shami | Wedding Invitation</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💍</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;600;800&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- background effects -->
+  <canvas id="sparkles"></canvas>
+  <canvas id="petals"></canvas>
+
+  <!-- ===== ENVELOPE INTRO ===== -->
+  <section id="envelopeScreen">
+    <div class="env-wrap">
+      <p class="tap-hint">💌 Tap to Open</p>
+
+      <button id="envelope" aria-label="Open the wedding invitation">
+        <div class="env-back"></div>
+
+        <div class="env-letter">
+          <p class="l-names">Thilina <span>&amp;</span> Shami</p>
+          <p class="l-sub">Wedding Invitation</p>
+        </div>
+
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <div class="env-seal"><span>♥</span></div>
+      </button>
+
+      <p class="from-line">With love • ආදරයෙන්</p>
+    </div>
+  </section>
+
+  <!-- ===== INVITATION ===== -->
+  <main id="invite">
+    <header data-reveal style="--d:.1s">
+      <p class="pre-title">YOU'RE INVITED TO THE WEDDING OF</p>
+      <div class="ornament"><i></i><span>✦</span><i></i></div>
+    </header>
+
+    <div class="names-block">
+      <h1 class="name si gold-text" data-reveal style="--d:.35s">Thilina</h1>
+      <div class="and" data-reveal style="--d:.55s"><span class="heart">♥</span></div>
+      <h1 class="name en gold-text" data-reveal style="--d:.75s">Shami</h1>
+    </div>
+
+    <p class="sinhala-line" data-reveal style="--d:1s">
+      අපේ විවාහ මංගල්‍ය උත්සවයට ඔබ සැමට ආරාධනා 💖
+    </p>
+
+    <div class="location-card" data-reveal style="--d:1.2s">
+      <p class="loc-label">— WEDDING LOCATION —</p>
+      <p class="loc-live"><span class="live-dot"></span>TikTok&nbsp;LIVE</p>
+      <p class="loc-user">Host Username&nbsp;&nbsp;@ishuishu2026</p>
+    </div>
+
+    <a id="joinBtn" class="join-btn" data-reveal style="--d:1.45s"
+       href="https://www.tiktok.com/@ishuishu2026/live" target="_blank" rel="noopener">
+      💍 JOIN THE LIVE NOW
+    </a>
+
+    <footer class="foot gold-text" data-reveal style="--d:1.65s">#Thilina+Shami</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
